@@ -4,11 +4,13 @@ import "./App.css";
 
 function App() {
   return (
-    <div className="page">
+    <>
       <PortfolioCard />
       <MovieExplorer />
-    </div>
+    </>
   );
 }
 
 export default App;
+
+

@@ -1,59 +1,160 @@
-.page {
+.portfolio-wrapper {
   min-height: 100vh;
-  background: #f4f6f8;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 40px 0;
-  font-family: Arial;
+  background: #f3f4f6;
+  padding: 40px;
 }
 
-.card {
-  background: white;
-  width: 360px;
-  padding: 24px;
-  border-radius: 16px;
-  text-align: center;
-  margin-bottom: 40px;
-}
-
-.card.dark {
-  background: #1f2933;
+.portfolio-wrapper.dark {
+  background: #0f172a;
   color: white;
 }
 
-img {
-  width: 96px;
+.toggle {
+  float: right;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.portfolio-card {
+  max-width: 420px;
+  margin: 80px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.portfolio-wrapper.dark .portfolio-card {
+  background: #020617;
+}
+
+.avatar {
+  width: 72px;
   border-radius: 50%;
 }
 
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
 .skills span {
-  background: #e0e0e0;
-  padding: 6px 10px;
-  margin: 4px;
-  border-radius: 15px;
-  display: inline-block;
+  background: #e0e7ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
 }
 
-.buttons button,
-.like {
-  margin: 5px;
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.movie-explorer {
-  width: 800px;
-  background: white;
-  padding: 24px;
+.contact {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+/* ===== MOVIE EXPLORER UI ===== */
+
+.movie-wrapper {
+  max-width: 1100px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 30px;
   border-radius: 16px;
 }
 
-.movie-list {
-  display: flex;
-  gap: 15px;
+.movie-wrapper h2 {
+  margin-bottom: 5px;
 }
 
-.movie {
-  background: #f9fafb;
-  padding: 15px;
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.search-row input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.search-row button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.movie-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.movie-card-ui {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
   border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.movie-card-ui h4 {
+  margin: 0;
+}
+
+.meta {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.right {
+  text-align: right;
+}
+
+.rating {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.movie-card-ui button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.empty {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.fav-item {
+  margin-bottom: 8px;
 }
